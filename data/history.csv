@@ -322,3 +322,4 @@ timestamp_utc,data_ida,data_volta,preco,moeda,fonte
 2026-12-08T15:23:14+00:00,2027-05-04,2027-05-11,655.0,BRL,google_flights
 2026-12-09T01:28:52+00:00,2027-05-04,2027-05-11,635.0,BRL,google_flights
 2026-12-10T04:33:33+00:00,2027-05-04,2027-05-11,625.0,BRL,google_flights
+2026-12-10T20:45:13+00:00,2027-05-04,2027-05-11,619.0,BRL,google_flights
